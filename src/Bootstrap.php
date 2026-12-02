@@ -90,7 +90,7 @@ class Bootstrap {
 		if ( is_null( $html ) ) {
 			$this->_init_template_args( $args['vars'] );
 
-			$templates = $this->_get_template_part_slugs( $args['slug'], $args['name'] );
+			$templates = $this->_get_template_part_slugs( $args['slug'], $args['name'], $args['vars'] );
 			ob_start();
 			$this->_locate_template( $templates, $args['vars'] );
 			$html = ob_get_clean();

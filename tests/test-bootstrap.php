@@ -46,6 +46,34 @@ class BootstrapTest extends WP_UnitTestCase {
 	/**
 	 * @test
 	 */
+	public function view_hierarchy_receives_filtered_vars() {
+		$hierarchy_vars = null;
+
+		add_filter(
+			$this->prefix . 'view_args',
+			function( $args ) {
+				$args['vars']['layout'] = 'wide';
+				return $args;
+			}
+		);
+
+		add_filter(
+			$this->prefix . 'view_hierarchy',
+			function( $hierarchy, $slug, $name, $vars ) use ( &$hierarchy_vars ) {
+				$hierarchy_vars = $vars;
+				return $hierarchy;
+			},
+			10,
+			4
+		);
+
+		$this->controller->render( 'slug', 'name', [ 'layout' => 'narrow' ] );
+		$this->assertSame( [ 'layout' => 'wide' ], $hierarchy_vars );
+	}
+
+	/**
+	 * @test
+	 */
 	public function define_html_by_filter() {
 		add_filter(
 			$this->prefix . 'view_render_definition',
