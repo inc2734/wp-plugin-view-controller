@@ -1,8 +1,11 @@
 <?php
 class BootstrapTest extends WP_UnitTestCase {
 
-	public function setup() {
-		parent::setup();
+	private $prefix;
+	private $controller;
+
+	public function set_up() {
+		parent::set_up();
 
 		$this->prefix     = 'inc2734_wp_plugin_view_controller_';
 		$this->controller = new \Inc2734\WP_Plugin_View_Controller\Bootstrap(
@@ -13,8 +16,8 @@ class BootstrapTest extends WP_UnitTestCase {
 		);
 	}
 
-	public function tearDown() {
-		parent::tearDown();
+	public function tear_down() {
+		parent::tear_down();
 	}
 
 	/**
