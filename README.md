@@ -1,6 +1,6 @@
 # WP Plugin View Controller
 
-[![Build Status](https://travis-ci.com/inc2734/wp-plugin-view-controller.svg?branch=master)](https://travis-ci.com/inc2734/wp-plugin-view-controller)
+[![CI](https://github.com/inc2734/wp-plugin-view-controller/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/inc2734/wp-plugin-view-controller/actions/workflows/ci.yml)
 [![Latest Stable Version](https://poser.pugx.org/inc2734/wp-plugin-view-controller/v/stable)](https://packagist.org/packages/inc2734/wp-plugin-view-controller)
 [![License](https://poser.pugx.org/inc2734/wp-plugin-view-controller/license)](https://packagist.org/packages/inc2734/wp-plugin-view-controller)
 
